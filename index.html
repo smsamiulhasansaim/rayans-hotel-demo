@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>রায়ান'স হোটেল অ্যান্ড রেস্টুরেন্ট | হোটেল ও রেস্টুরেন্ট, রংপুর</title>
+<meta name="description" content="রায়ান'স হোটেল অ্যান্ড রেস্টুরেন্ট — লালকুঠি রোড, রংপুর। আরামদায়ক কক্ষ, নিজস্ব রেস্টুরেন্ট, ফ্রি ব্রেকফাস্ট ও পার্কিং, ইভেন্ট স্পেস। রুমের ভাড়া জানতে কল করুন ০১৭৩৮-৬৯৫৭২৫।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Noto+Serif+Bengali:wght@600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f3ea; --bg2:#efe8d6; --card:#fffdf7; --card2:#fffdf7;
+  --line:#e3dac6; --line2:#cbbf9f;
+  --text:#1f2a22; --muted:#5d6b5f; --muted2:#8a958b;
+  --accent:#9a7b1e; --accent-d:#7d6314; --accent-soft:rgba(154,123,30,.12);
+  --on-accent:#ffffff; --header-bg:rgba(247,243,234,.88);
+  --shadow:0 18px 40px rgba(30,40,35,.10); --r-lg:22px; --r-md:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Hind Siliguri","Playfair Display",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{line-height:1.3;font-weight:700}
+h1,h2{font-family:"Playfair Display","Noto Serif Bengali","Hind Siliguri",serif;letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3.4vw,2.15rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--accent);border-radius:2px}
+.lead{color:var(--muted);max-width:640px;margin-top:10px;font-size:1.05rem}
+section{padding:84px 0;scroll-margin-top:80px}
+svg{display:block}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}*{animation-duration:.01ms !important;animation-iteration-count:1 !important}}
+header{position:sticky;top:0;z-index:50;background:var(--header-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:1.12rem;line-height:1.25}
+.brand .mark{width:42px;height:42px;border-radius:12px;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.18);font-family:"Playfair Display",serif;font-size:1.35rem;font-weight:700}
+.brand .mark img{width:42px;height:42px;object-fit:cover}
+.brand small{display:block;font-size:.72rem;font-weight:500;color:var(--muted);letter-spacing:.02em}
+.nav-links{display:flex;gap:30px;font-size:.96rem;color:var(--muted)}
+.nav-links a{position:relative;padding:4px 0;transition:color .25s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);border-radius:2px;transition:width .3s}
+.nav-links a:hover{color:var(--text)}
+.nav-links a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--accent);color:var(--on-accent);font-weight:700;padding:12px 22px;border-radius:999px;border:0;cursor:pointer;font-size:.98rem;font-family:inherit;line-height:1.4;transition:transform .25s,box-shadow .25s,background .25s;white-space:nowrap}
+.btn:hover{background:var(--accent-d);transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line2)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 10px 26px rgba(0,0,0,.08)}
+.btn svg{flex:none}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.menu-btn{display:none;background:none;border:1px solid var(--line2);border-radius:10px;width:42px;height:42px;align-items:center;justify-content:center;cursor:pointer;color:var(--text)}
+@media(max-width:860px){
+  .nav-links{display:none}
+  .nav-cta .btn span.ph{display:none}
+  .nav-cta .btn span.ph-m{display:inline}
+  .menu-btn{display:inline-flex}
+  .nav-links.open{display:flex;position:absolute;top:70px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 22px 16px}
+  .nav-links.open a{padding:12px 0;border-bottom:1px solid var(--line);font-size:1.02rem}
+  .nav-links.open a::after{display:none}
+}
+.hero{padding:72px 0 84px;background:radial-gradient(820px 420px at 88% -8%,rgba(154,123,30,.14),transparent 62%),radial-gradient(640px 380px at -8% 108%,rgba(30,77,59,.10),transparent 60%),linear-gradient(180deg,#fbf8f1,#f7f3ea)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:40px}}
+.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line2);background:var(--card);border-radius:999px;padding:7px 15px;font-size:.9rem;color:var(--muted)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(154,123,30,.45)}70%{box-shadow:0 0 0 9px rgba(0,0,0,0)}100%{box-shadow:0 0 0 0 rgba(0,0,0,0)}}
+.hero h1{font-size:clamp(2.1rem,5.2vw,3.4rem);font-weight:800;margin:22px 0 0;letter-spacing:-.015em}
+.hero h1 .hl{color:var(--accent);position:relative;white-space:nowrap}
+.hero p{color:var(--muted);max-width:580px;margin:18px 0 30px;font-size:1.08rem}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:46px;padding-top:28px;border-top:1px solid var(--line)}
+.hero-meta div b{display:block;font-size:1.18rem;font-weight:700}
+.hero-meta div span{color:var(--muted);font-size:.9rem}
+.hero-visual{position:relative}
+.hero-visual .frame{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line2);position:relative}
+.hero-visual .frame img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4;transition:transform .8s cubic-bezier(.22,.61,.36,1)}
+.hero-visual:hover .frame img{transform:scale(1.045)}
+.hero-visual .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.45));pointer-events:none}
+.chip{position:absolute;background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:11px 15px;font-size:.9rem;box-shadow:0 12px 28px rgba(0,0,0,.16);display:flex;align-items:center;gap:10px;z-index:2}
+.chip b{display:block;font-size:.98rem;line-height:1.35}
+.chip span{color:var(--muted);font-size:.82rem;line-height:1.35}
+.chip .dot{width:34px;height:34px;border-radius:10px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;flex:none;color:var(--accent)}
+.chip-1{left:-18px;bottom:34px}
+.chip-2{right:-12px;top:26px}
+@media(max-width:560px){.chip-1{left:10px}.chip-2{right:10px}}
+.hero-enter{animation:heroUp .85s cubic-bezier(.22,.61,.36,1) both;animation-delay:var(--d,0s)}
+@keyframes heroUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:28px 26px;transition:transform .35s cubic-bezier(.22,.61,.36,1),border-color .35s,box-shadow .35s}
+.card:hover{transform:translateY(-7px);border-color:var(--accent);box-shadow:var(--shadow)}
+.card .ico{width:52px;height:52px;border-radius:14px;background:var(--accent-soft);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin-bottom:18px;transition:transform .35s,background .35s;color:var(--accent)}
+.card:hover .ico{transform:scale(1.08)}
+.card h3{font-size:1.14rem;margin-bottom:7px}
+.card p{color:var(--muted);font-size:.96rem}
+.gallery{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+@media(max-width:860px){.g-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.g-grid{grid-template-columns:1fr}}
+.g-item{border-radius:var(--r-lg);overflow:hidden;position:relative;border:1px solid var(--line);background:var(--card);transition:transform .35s cubic-bezier(.22,.61,.36,1),box-shadow .35s,border-color .35s}
+.g-item:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:var(--accent)}
+.g-item img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s cubic-bezier(.22,.61,.36,1)}
+.g-item:hover img{transform:scale(1.06)}
+.g-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 15px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.78));font-weight:600;font-size:1rem;color:#fff}
+.g-item figcaption span{display:block;font-size:.84rem;color:#d5dbdd;font-weight:400}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:center;margin-top:10px}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:36px}}
+.about-img{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line2)}
+.about-img img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.why-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+@media(max-width:640px){.why-list{grid-template-columns:1fr}}
+.why-list li{list-style:none;display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:20px 22px;transition:transform .3s,border-color .3s}
+.why-list li:hover{transform:translateY(-4px);border-color:var(--accent)}
+.why-list .tick{width:30px;height:30px;border-radius:50%;background:var(--accent-soft);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex:none;margin-top:2px;color:var(--accent)}
+.why-list b{display:block;font-size:1.04rem}
+.why-list span{color:var(--muted);font-size:.94rem}
+.doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:38px}
+@media(max-width:760px){.doc-grid{grid-template-columns:1fr}}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:30px 28px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.doc:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:var(--shadow)}
+.doc .avatar{width:58px;height:58px;border-radius:50%;background:var(--accent-soft);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin-bottom:16px;color:var(--accent)}
+.doc h3{font-size:1.2rem}
+.doc .role{color:var(--accent);font-weight:600;font-size:.95rem;margin:4px 0 10px}
+.doc p{color:var(--muted);font-size:.96rem}
+.doc .hrs{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);font-size:.94rem;color:var(--muted)}
+.doc .hrs b{color:var(--text)}
+.book-box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px 36px;margin-top:34px;position:relative;overflow:hidden}
+.book-box::before{content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;border-radius:50%;background:var(--accent-soft);filter:blur(6px)}
+.book-box h3{font-size:1.4rem;margin-bottom:9px}
+.book-box p{color:var(--muted);max-width:560px}
+.book-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;position:relative}
+@media(max-width:640px){.book-form{grid-template-columns:1fr}}
+.book-form label{display:block;font-size:.88rem;font-weight:600;color:var(--muted);margin-bottom:6px}
+.book-form input,.book-form select,.book-form textarea{width:100%;padding:12px 14px;border:1px solid var(--line2);border-radius:12px;background:var(--bg);color:var(--text);font-family:inherit;font-size:.98rem;outline:none;transition:border-color .25s}
+.book-form input:focus,.book-form select:focus,.book-form textarea:focus{border-color:var(--accent)}
+.book-form .full{grid-column:1/-1}
+.book-form .btn{margin-top:4px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:30px 28px;transition:transform .3s,border-color .3s}
+.panel:hover{transform:translateY(-4px);border-color:var(--line2)}
+.panel h3{margin-bottom:18px;font-size:1.18rem;display:flex;align-items:center;gap:10px}
+.panel h3 svg{flex:none;color:var(--accent)}
+.hours-row{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:.99rem}
+.hours-row:last-child{border-bottom:0}
+.hours-row span:last-child{color:var(--muted);text-align:right}
+.hours-row .open-tag{color:var(--accent);font-weight:600}
+.note{font-size:.89rem;color:var(--muted);margin-top:16px}
+.contact-row{display:flex;gap:14px;align-items:flex-start;padding:11px 0}
+.contact-row .c-ico{width:40px;height:40px;border-radius:11px;background:var(--accent-soft);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex:none;color:var(--accent)}
+.contact-row b{display:block;font-size:.9rem;color:var(--muted);font-weight:600}
+.contact-row a.big{font-size:1.14rem;font-weight:700;transition:color .25s}
+.contact-row a.big:hover{color:var(--accent)}
+.contact-row a.link{color:var(--accent);font-size:.94rem}
+.contact-row a.link:hover{text-decoration:underline}
+.cta-inner{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:44px 38px;text-align:center;box-shadow:var(--shadow)}
+.cta-inner h2{margin-bottom:10px}
+.cta-inner p{color:var(--muted);max-width:520px;margin:0 auto 26px}
+.cta-inner .hero-cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:38px 0 44px;color:var(--muted);font-size:.93rem}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.foot b{color:var(--text)}
+.foot .f-brand{display:flex;align-items:center;gap:11px}
+.foot .f-brand .mark{width:38px;height:38px;border-radius:10px;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",serif;font-weight:700;font-size:1.1rem}
+.foot .f-brand img{width:38px;height:38px;border-radius:10px;object-fit:cover}
+.demo-line{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted2)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true">রা</span>
+      <span>রায়ান'স হোটেল<small>হোটেল ও রেস্টুরেন্ট · রংপুর</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks"><a href="#services">সুবিধা</a><a href="#gallery">এক ঝলকে</a><a href="#why">কেন আমরা</a><a href="#booking">বুকিং</a><a href="#contact">যোগাযোগ</a></nav>
+    <div class="nav-cta">
+      <a class="btn" href="tel:+8801738695725">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="ph">০১৭৩৮-৬৯৫৭২৫</span><span class="ph-m" style="display:none">কল করুন</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="মেনু খুলুন" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill hero-enter" style="--d:.05s"><i></i><span>লালকুঠি রোড, রংপুর · ফ্রি ব্রেকফাস্ট ও পার্কিং</span></span>
+        <h1 class="hero-enter" style="--d:.15s">রংপুর শহরের প্রাণকেন্দ্রে<br><span class="hl">আরামদায়ক থাকা</span><br>ও খাবারের ঠিকানা।</h1>
+        <p class="hero-enter" style="--d:.25s">রংপুর শহরের প্রাণকেন্দ্রে অবস্থিত রায়ান'স হোটেল — অতিথিদের আরামদায়ক অভিজ্ঞতার জন্য প্রয়োজনীয় সব সুবিধাসহ। থাকা, খাবার আর অনুষ্ঠান — সব এক ঠিকানায়।</p>
+        <div class="hero-cta hero-enter" style="--d:.35s">
+          <a class="btn" href="https://wa.me/8801738695725?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A8%E2%80%99%E0%A6%B8%20%E0%A6%B9%E0%A7%8B%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0%20%E0%A6%B0%E0%A7%81%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%AD%E0%A6%BE%E0%A7%9C%E0%A6%BE%20%E0%A6%93%20%E0%A6%AC%E0%A7%81%E0%A6%95%E0%A6%BF%E0%A6%82%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.29A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4"/></svg> WhatsApp-এ মেসেজ করুন</a>
+          <a class="btn ghost" href="#contact">ঠিকানা ও সময় দেখুন <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="hero-meta hero-enter" style="--d:.45s"><div><b>৪.২ রেটিং</b><span>১৩৯ রিভিউ</span></div><div><b>ফ্রি ব্রেকফাস্ট</b><span>থাকার সঙ্গে</span></div><div><b>ইভেন্ট স্পেস</b><span>অনুষ্ঠানের ব্যবস্থা</span></div></div>
+      </div>
+      <div class="hero-visual hero-enter" style="--d:.3s">
+        <div class="frame"><img src="images/hero.jpg" alt="রায়ান’স হোটেলের অতিথি কক্ষ" width="880" height="748" fetchpriority="high"></div>
+        <div class="chip chip-2"><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div><b>লালকুঠি রোড, রংপুর</b><span>রংপুর শহরের প্রাণকেন্দ্রে</span></div></div>
+        <div class="chip chip-1"><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>ফ্রি পার্কিং</b><span>অতিথিদের জন্য</span></div></div>
+      </div>
+    </div>
+  </section>
+  <section id="services">
+    <div class="wrap">
+      <span class="eyebrow reveal">সুবিধা ও সেবা</span>
+      <h2 class="reveal" style="--d:.08s">যা যা পাবেন — এক ঠিকানায়</h2>
+      <p class="lead reveal" style="--d:.14s">থাকা থেকে খাবার, অনুষ্ঠান থেকে পার্কিং — অতিথিদের প্রয়োজনের সবকিছু।</p>
+      <div class="grid"><div class="card reveal" style="--d:0.00s"><div class="ico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg></div><h3>আরামদায়ক কক্ষ</h3><p>পরিষ্কার-পরিচ্ছন্ন ও সাজানো কক্ষ — ব্যবসায়িক বা পারিবারিক ভ্রমণে আরামে থাকার ব্যবস্থা।</p></div><div class="card reveal" style="--d:0.08s"><div class="ico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></div><h3>নিজস্ব রেস্টুরেন্ট</h3><p>হোটেলের নিজস্ব রেস্টুরেন্টে খাবারের ব্যবস্থা — অতিথিদের জন্য সহজ ও সুবিধাজনক।</p></div><div class="card reveal" style="--d:0.16s"><div class="ico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg></div><h3>ফ্রি ব্রেকফাস্ট</h3><p>থাকার সঙ্গে সকালের নাশতা ফ্রি — দিন শুরু করুন নিশ্চিন্তে।</p></div><div class="card reveal" style="--d:0.00s"><div class="ico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></div><h3>ফ্রি পার্কিং</h3><p>অতিথিদের গাড়ি রাখার ফ্রি পার্কিং সুবিধা আছে।</p></div><div class="card reveal" style="--d:0.08s"><div class="ico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg></div><h3>ইভেন্ট স্পেস</h3><p>অনুষ্ঠান, প্রশিক্ষণ বা সভার জন্য ইভেন্ট স্পেসের ব্যবস্থা আছে।</p></div><div class="card reveal" style="--d:0.16s"><div class="ico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></div><h3>পরিচ্ছন্ন পরিবেশ</h3><p>পরিচ্ছন্ন কক্ষ ও পরিবেশ — অতিথিদের আরামই আমাদের অগ্রাধিকার।</p></div></div>
+    </div>
+  </section>
+
+
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <span class="eyebrow reveal">হোটেলের এক ঝলক</span>
+      <h2 class="reveal" style="--d:.08s">এক ঝলকে রায়ান’স হোটেল</h2>
+      <p class="lead reveal" style="--d:.14s">কক্ষ, রেস্টুরেন্ট আর হোটেলের পরিবেশ — এক নজরে দেখে নিন।</p>
+      <div class="g-grid"><figure class="g-item reveal" style="--d:0.00s"><img src="images/room.jpg" alt="অতিথি কক্ষ" width="1000" height="750" loading="lazy"><figcaption>অতিথি কক্ষ<span>আরামদায়ক ও সাজানো কক্ষ</span></figcaption></figure><figure class="g-item reveal" style="--d:0.10s"><img src="images/dining.jpg" alt="রেস্টুরেন্ট ও ইভেন্ট স্পেস" width="1000" height="750" loading="lazy"><figcaption>রেস্টুরেন্ট ও ইভেন্ট স্পেস<span>খাবার ও অনুষ্ঠানের ব্যবস্থা</span></figcaption></figure><figure class="g-item reveal" style="--d:0.20s"><img src="images/food1.jpg" alt="কাচ্চি বিরিয়ানি" width="1000" height="750" loading="lazy"><figcaption>কাচ্চি বিরিয়ানি<span>রেস্টুরেন্টের খাবারের এক ঝলক</span></figcaption></figure><figure class="g-item reveal" style="--d:0.00s"><img src="images/food2.jpg" alt="বিরিয়ানি ও সালাদ" width="1000" height="750" loading="lazy"><figcaption>বিরিয়ানি ও সালাদ<span>রেস্টুরেন্টের খাবারের এক ঝলক</span></figcaption></figure><figure class="g-item reveal" style="--d:0.10s"><img src="images/lobby.jpg" alt="রিসেপশন ডেস্ক" width="1000" height="750" loading="lazy"><figcaption>রিসেপশন ডেস্ক<span>অতিথিদের স্বাগত জানাতে প্রস্তুত</span></figcaption></figure><figure class="g-item reveal" style="--d:0.20s"><img src="images/exterior.jpg" alt="হোটেল ভবন" width="1000" height="750" loading="lazy"><figcaption>হোটেল ভবন<span>সন্ধ্যায় আলোকিত হোটেল</span></figcaption></figure></div>
+    </div>
+  </section>
+  <section class="why" id="why">
+    <div class="wrap">
+      <span class="eyebrow reveal">কেন রায়ান’স হোটেল?</span>
+      <h2 class="reveal" style="--d:.08s">অতিথিরা যা পান</h2>
+      <p class="lead reveal" style="--d:.14s">রংপুরে থাকার জন্য রায়ান’স হোটেল বেছে নেওয়ার কারণ —</p>
+      <ul class="why-list"><li class="reveal" style="--d:0.00s"><span class="tick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>শহরের প্রাণকেন্দ্রে</b><span>লালকুঠি রোডে অবস্থিত — রংপুর শহরের যেকোনো জায়গা থেকে সহজে আসা যায়।</span></div></li><li class="reveal" style="--d:0.08s"><span class="tick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>ফ্রি ব্রেকফাস্ট ও পার্কিং</b><span>থাকার সঙ্গে সকালের নাশতা ও গাড়ি পার্কিং ফ্রি।</span></div></li><li class="reveal" style="--d:0.00s"><span class="tick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>রেস্টুরেন্ট ও ইভেন্ট স্পেস</b><span>খাবার আর অনুষ্ঠান — সব এক ঠিকানায়।</span></div></li><li class="reveal" style="--d:0.08s"><span class="tick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>৪.২ রেটিং</b><span>অতিথিদের ১৩৯টি রিভিউয়ে ৪.২ রেটিং।</span></div></li></ul>
+    </div>
+  </section>
+  <section id="booking" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow reveal">বুকিং</span>
+      <h2 class="reveal" style="--d:.08s">রুম বুক করুন</h2>
+      <p class="lead reveal" style="--d:.14s">নিচের ফরমটি পূরণ করুন — আপনার অনুরোধ WhatsApp-এ চলে যাবে।</p>
+      <div class="book-box reveal" style="--d:.2s">
+        <h3>রুমের ভাড়া জানতে যোগাযোগ করুন</h3>
+        <p>রুমের ভাড়া, খালি থাকা ও বুকিং সম্পর্কে জানতে WhatsApp-এ মেসেজ করুন বা কল করুন — আমরা দ্রুত জানিয়ে দেব। নিচের ফরমটি পূরণ করলেও আপনার বার্তা WhatsApp-এ চলে যাবে।</p>
+
+      <form class="book-form" id="bookForm">
+        <div><label for="bf-name">আপনার নাম</label><input id="bf-name" type="text" placeholder="আপনার নাম লিখুন" required></div>
+        <div><label for="bf-sel">কত রাত থাকবেন?</label><select id="bf-sel"><option>১ রাত</option><option>২ রাত</option><option>৩ রাত</option><option>৪ রাত বা বেশি</option></select></div>
+        <div><label for="bf-date">চেক-ইন তারিখ</label><input id="bf-date" type="text" placeholder=""></div>
+        <div class="full"><label for="bf-note">অতিরিক্ত বার্তা (যদি থাকে)</label><textarea id="bf-note" rows="2" placeholder="যেমন: কতজন থাকবেন, বিশেষ কোনো প্রয়োজন…"></textarea></div>
+        <div class="full"><button class="btn" type="submit"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.29A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4"/></svg> WhatsApp-এ বুকিং অনুরোধ পাঠান</button></div>
+      </form>
+
+      </div>
+    </div>
+  </section>
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow reveal">যোগাযোগ</span>
+      <h2 class="reveal" style="--d:.08s">যোগাযোগ ও সময়</h2>
+      <div class="split">
+        <div class="panel reveal" style="--d:.1s">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> খোলার সময়</h3>
+          <div class="hours-row"><span>হোটেল</span><span>সময়সূচি প্রকাশিত নয় — কল করে জেনে নিন</span></div>
+          <p class="note">রুমের ভাড়া, খালি থাকা ও বুকিং সম্পর্কে কল বা WhatsApp-এ জানতে পারবেন।</p>
+        </div>
+        <div class="panel reveal" style="--d:.18s">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> ঠিকানা ও যোগাযোগ</h3>
+          <div class="contact-row"><span class="c-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div><b>ঠিকানা</b><span>লালকুঠি রোড, রংপুর ৫৪০০</span><br><a class="link" href="https://www.google.com/maps?q=25.760989,89.23576" target="_blank" rel="noopener">Google Maps-এ দেখুন &rarr;</a></div></div><div class="contact-row"><span class="c-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><div><b>ফোন / WhatsApp</b><a class="big" href="tel:+8801738695725">০১৭৩৮-৬৯৫৭২৫</a></div></div><div class="contact-row"><span class="c-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></span><div><b>Instagram</b><a class="link" href="https://www.instagram.com/rayans_hotel_restaurant" target="_blank" rel="noopener">রায়ান’স হোটেল — Instagram পেজ</a></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cta-strip" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-inner reveal">
+        <h2>রংপুরে থাকার পরিকল্পনা করছেন?</h2>
+        <p>রুমের ভাড়া জানতে এখনই WhatsApp করুন — বুকিং সহজ ও দ্রুত।</p>
+        <div class="hero-cta">
+          <a class="btn" href="https://wa.me/8801738695725?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A8%E2%80%99%E0%A6%B8%20%E0%A6%B9%E0%A7%8B%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0%20%E0%A6%B0%E0%A7%81%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%AD%E0%A6%BE%E0%A7%9C%E0%A6%BE%20%E0%A6%93%20%E0%A6%AC%E0%A7%81%E0%A6%95%E0%A6%BF%E0%A6%82%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.29A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4"/></svg> WhatsApp-এ মেসেজ করুন</a>
+          <a class="btn ghost" href="tel:+8801738695725">০১৭৩৮-৬৯৫৭২৫</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="f-brand"><span class="mark">রা</span><span><b>রায়ান'স হোটেল</b> &middot; হোটেল ও রেস্টুরেন্ট · রংপুর</span></div>
+      <div>ফোন: <a href="tel:+8801738695725">০১৭৩৮-৬৯৫৭২৫</a></div>
+    </div>
+    <p class="demo-line">ডেমো ওয়েবসাইট — NORTH Developer RNG</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  }
+})();
+(function(){
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('navLinks');
+  btn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ nav.classList.remove('open'); });
+  });
+})();
+
+(function(){
+  var form = document.getElementById('bookForm');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = document.getElementById('bf-name').value.trim();
+    var sel = document.getElementById('bf-sel').value;
+    var date = document.getElementById('bf-date').value.trim();
+    var note = document.getElementById('bf-note').value.trim();
+    if(!name){ document.getElementById('bf-name').focus(); return; }
+    var lines = ['আসসালামু আলাইকুম, আমি রায়ান’স হোটেলে রুম বুক করতে চাই।', 'নাম: ' + name, 'কত রাত থাকবেন?: ' + sel];
+    if(date){ lines.push('চেক-ইন তারিখ: ' + date); }
+    if(note){ lines.push('বার্তা: ' + note); }
+    window.open('https://wa.me/8801738695725?text=' + encodeURIComponent(lines.join('
+')), '_blank');
+  });
+})();
+</script>
+
+</body>
+</html>
